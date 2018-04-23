@@ -1,4 +1,4 @@
-# [Plantilla para reportar experimentos de clasificación](plantilla_experimentos)
+* [Plantilla para reportar experimentos de clasificación](plantilla_experimentos)
 
 
 # Pedestrian datasets links:
