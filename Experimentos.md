@@ -65,12 +65,13 @@
     * Training: 
         * Precision: 3614 / 3618 = 0.9988944168048646.
         * Recall: 3614 / 3614 = 1.0.
-        * Falsos positivos: 4.
+        * Falsos positivos: 4. [Ver imagenes](https://drive.google.com/open?id=1eHrKmHzeOs5idwisZbc_Uv5FBs-7UIwG).
         * Falsos negativos: 0.
     * Test: 
         * Precision: 297 / 297 = 1.0.
         * Recall: 297 / 300 = 0.99.
         * Falsos positivos: 0.
-        * Falsos negativos: 3.
+        * Falsos negativos: 3. [Ver imagenes](https://drive.google.com/open?id=1_E6MMtU4-YQj_mSsLPdWtjjgsOw1aK_B).
 * Método de detección:
 * Resultados de detección:
+
