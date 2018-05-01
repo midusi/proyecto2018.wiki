@@ -75,3 +75,45 @@
 * Método de detección:
 * Resultados de detección:
 
+### Experimento #4
+**Nota**: (el resto de los parametros son iguales al experimento anterior)
+* Fecha:1/5/18, 12:50
+* Clasificador: LinearSVC(**C=150**, class_weight=None, dual=True, fit_intercept=True,
+     intercept_scaling=1, loss='squared_hinge', max_iter=1000,
+     multi_class='ovr', penalty='l2', random_state=None, tol=0.0001,
+     verbose=0)
+* Resultados de clasificación:
+    * Training: 
+        * Precision: 3614 / 3618 = 0.9988944168048646.
+        * Recall: 3614 / 3614 = 1.0.
+        * Falsos positivos: 4.
+        * Falsos negativos: 0.
+    * Test: 
+        * Precision: 298 / 298 = 1.0.
+        * Recall: 298 / 300 = 0.9933333333333333.
+        * Falsos positivos: 0. [Ver imagenes](https://drive.google.com/open?id=1l1l1LImDe5TPnzCMS2wJ2afmgz78Xc7y).
+        * Falsos negativos: 2.
+* Método de detección:
+* Resultados de detección:
+
+### Experimento #5
+**Nota**: (el resto de los parametros son iguales al experimento anterior)
+* Fecha:1/5/18, 13:30
+* Clasificador: LinearSVC(**C=250**, class_weight=None, dual=True, fit_intercept=True,
+     intercept_scaling=1, loss='squared_hinge', max_iter=1000,
+     multi_class='ovr', penalty='l2', random_state=None, tol=0.0001,
+     verbose=0)
+* Resultados de clasificación:
+    * Training: 
+        * Precision: 3614 / 3617 = 0.9991705833563727.
+        * Recall: 3614 / 3614 = 1.0.
+        * Falsos positivos: 3.
+        * Falsos negativos: 0.
+    * Test: 
+        * Precision: 298 / 298 = 1.0.
+        * Recall: 298 / 300 = 0.9933333333333333.
+        * Falsos positivos: 0.
+        * Falsos negativos: 2. [Ver imagenes](https://drive.google.com/open?id=1fztBPScusRAgQBl8ydJ13QacbQfcPbjo).
+* Método de detección:
+* Resultados de detección:
+
