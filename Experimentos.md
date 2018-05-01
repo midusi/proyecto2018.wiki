@@ -1,4 +1,4 @@
-Experimento #1
+### Experimento #1
 * Fecha:1/5/18, 12:00
 * Autor: Genaro
 * Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/SVM/svmSample.py
@@ -24,6 +24,48 @@ Experimento #1
         * Precision: 3614 / 3621 = 0.9980668323667495.
         * Recall: 3614 / 3614 = 1.0.
         * Falsos positivos: 7.
+        * Falsos negativos: 0.
+    * Test: 
+        * Precision: 297 / 297 = 1.0.
+        * Recall: 297 / 300 = 0.99.
+        * Falsos positivos: 0.
+        * Falsos negativos: 3.
+* Método de detección:
+* Resultados de detección:
+
+### Experimento #2
+**Nota**: (el resto de los parametros son iguales al experimento anterior)
+* Fecha:1/5/18, 12:47
+* Clasificador: LinearSVC(**C=50**, class_weight=None, dual=True, fit_intercept=True,
+     intercept_scaling=1, loss='squared_hinge', max_iter=1000,
+     multi_class='ovr', penalty='l2', random_state=None, tol=0.0001,
+     verbose=0)
+* Resultados de clasificación:
+    * Training: 
+        * Precision: 3614 / 3622 = 0.9977912755383765.
+        * Recall: 3614 / 3614 = 1.0.
+        * Falsos positivos: 8.
+        * Falsos negativos: 0.
+    * Test: 
+        * Precision: 297 / 297 = 1.0.
+        * Recall: 297 / 300 = 0.99.
+        * Falsos positivos: 0.
+        * Falsos negativos: 3.
+* Método de detección:
+* Resultados de detección:
+
+### Experimento #3
+**Nota**: (el resto de los parametros son iguales al experimento anterior)
+* Fecha:1/5/18, 12:50
+* Clasificador: LinearSVC(**C=100**, class_weight=None, dual=True, fit_intercept=True,
+     intercept_scaling=1, loss='squared_hinge', max_iter=1000,
+     multi_class='ovr', penalty='l2', random_state=None, tol=0.0001,
+     verbose=0)
+* Resultados de clasificación:
+    * Training: 
+        * Precision: 3614 / 3618 = 0.9988944168048646.
+        * Recall: 3614 / 3614 = 1.0.
+        * Falsos positivos: 4.
         * Falsos negativos: 0.
     * Test: 
         * Precision: 297 / 297 = 1.0.
