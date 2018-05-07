@@ -117,3 +117,28 @@
 * Método de detección:
 * Resultados de detección:
 
+### Experimento #6
+* Fecha:6/5/18, 20:00
+* Autor: Joaquin
+* Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/Joaquin/svmSample.py
+* Dataset(s):  INRIA, 96x48,
+    * INRIA:
+        * Negativas: 3000.
+        * Positivas: 614.
+* Preprocesamiento: Nada.
+* Características: HOGs, {orientations=9, pixels_per_cell=(8, 8), cells_per_block=(3, 3), visualise=False, transform_sqrt=False, feature_vector=True, normalise=None}
+* Clasificador: SVC(C=1.0, kernel=’rbf’, degree=3, gamma=’auto’, coef0=0.0, shrinking=True, probability=False, tol=0.001, cache_size=200, class_weight=None, verbose=False, max_iter=-1, decision_function_shape=’ovr’, random_state=None)
+* Dataset(s) para detección: INRIA Person Dataset
+* Resultados de clasificación:
+    * Training: 
+        * Precision: 603 / 858  =  0.7027972027972028
+        * Recall: 603 / 613  =  0.9836867862969005
+        * Falsos positivos: 255.
+        * Falsos negativos: 10.
+    * Test: 
+        * Precision: 188 / 350  =  0.5371428571428571
+        * Recall: 188 / 191  =  0.9842931937172775
+        * Falsos positivos: 162.
+        * Falsos negativos: 3.
+* Método de detección:
+* Resultados de detección:
