@@ -120,11 +120,11 @@
 ### Experimento #6
 * Fecha:6/5/18, 20:00
 * Autor: Joaquin
-* Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/Joaquin/svmSample.py
+* Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/Joaquin/svm.py
 * Dataset(s):  INRIA, 96x48,
     * INRIA:
-        * Negativas: 3000.
-        * Positivas: 614.
+        * Negativas: 1155.
+        * Positivas: 613.
 * Preprocesamiento: Nada.
 * Características: HOGs, {orientations=9, pixels_per_cell=(8, 8), cells_per_block=(3, 3), visualise=False, transform_sqrt=False, feature_vector=True, normalise=None}
 * Clasificador: SVC(C=1.0, kernel=’rbf’, degree=3, gamma=’auto’, coef0=0.0, shrinking=True, probability=False, tol=0.001, cache_size=200, class_weight=None, verbose=False, max_iter=-1, decision_function_shape=’ovr’, random_state=None)
