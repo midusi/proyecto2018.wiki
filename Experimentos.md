@@ -122,9 +122,12 @@
 * Autor: Joaquin
 * Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/Joaquin/svm.py
 * Dataset(s):  INRIA, 96x48,
-    * INRIA:
+    * INRIA Train:
         * Negativas: 1155.
         * Positivas: 613.
+    * INRIA Test:
+        * Negativas: 539.
+        * Positivas: 191.
 * Preprocesamiento: Nada.
 * Características: HOGs, {orientations=9, pixels_per_cell=(8, 8), cells_per_block=(3, 3), visualise=False, transform_sqrt=False, feature_vector=True, normalise=None}
 * Clasificador: SVC(C=1.0, kernel=’rbf’, degree=3, gamma=’auto’, coef0=0.0, shrinking=True, probability=False, tol=0.001, cache_size=200, class_weight=None, verbose=False, max_iter=-1, decision_function_shape=’ovr’, random_state=None)
@@ -140,5 +143,34 @@
         * Recall: 188 / 191  =  0.9842931937172775
         * Falsos positivos: 162.
         * Falsos negativos: 3.
+* Método de detección:
+* Resultados de detección:
+
+### Experimento #7
+* Fecha:6/5/18, 20:30
+* Autor: Joaquin
+* Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/Joaquin/svm.py
+* Dataset(s):  INRIA, 96x48,
+    * INRIA Train:
+        * Negativas: 1155.
+        * Positivas: 613.
+    * INRIA Test:
+        * Negativas: 539.
+        * Positivas: 191.
+* Preprocesamiento: Nada.
+* Características: HOGs, {orientations=9, pixels_per_cell=(8, 8), cells_per_block=(3, 3), visualise=False, transform_sqrt=False, feature_vector=True, normalise=None}
+* Clasificador: LinearSVC(penalty=’l2’, loss=’squared_hinge’, dual=True, tol=0.0001, C=1.0, multi_class=’ovr’, fit_intercept=True, intercept_scaling=1, class_weight=None, verbose=0, random_state=None, max_iter=1000)
+* Dataset(s) para detección: INRIA Person Dataset
+* Resultados de clasificación:
+    * Training: 
+        * Precision: 613 / 613  =  1.0
+        * Recall: 613 / 613  =  1.0
+        * Falsos positivos: 0.
+        * Falsos negativos: 0.
+    * Test: 
+        * Precision: 183 / 239  =  0.7656903765690377
+        * Recall: 183 / 191  =  0.9581151832460733
+        * Falsos positivos: 56.
+        * Falsos negativos: 8.
 * Método de detección:
 * Resultados de detección:
