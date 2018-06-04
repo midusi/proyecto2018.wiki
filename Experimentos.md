@@ -174,3 +174,48 @@
         * Falsos negativos: 8.
 * Método de detección:
 * Resultados de detección:
+
+### Experimento #7
+* Descripción: se quiere averiguar si el escalado a grises de las imagenes con numpy o skimage altera el resultado de predicción final. Los datos de entrenamiento y testeo son los mismos que
+* Fecha:4/6/18, 17:30
+* Autor: Genaro
+* Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/SVM/svmSample.py
+* Dataset(s):  Daimler e INRIA, 96x48,
+    * Daimler:
+        * Negativas: 3000.
+        * Positivas: 3000.
+    * INRIAR:
+        * Negativas: 3000.
+        * Positivas: 614.
+    * Total: 
+        * Positivas 3614.
+        * Negativas: 6000.
+* Preprocesamiento: Resize de las imagenes del dataset de test.
+* Características: HOGs, {orientations=9,pixels_per_cell:(8,8),cells_per_block:(3,3),block_norm='L2-Hys',transform_sqrt=True}
+* Clasificador: LinearSVC(C=200, class_weight=None, dual=True, fit_intercept=True,
+     intercept_scaling=1, loss='squared_hinge', max_iter=1000,
+     multi_class='ovr', penalty='l2', random_state=None, tol=0.0001,
+     verbose=0)
+* Dataset(s) para detección: Daimler Pedestrian Segmentation Benchmark Dataset (solo peatones/ positivos)
+* Resultados de clasificación:
+    * Training con numpy: 
+        * Precision: 3614 / 3619 = 0.998
+        * Recall: 3614 / 3614 = 1.0.
+        * Falsos positivos: 5.
+        * Falsos negativos: 0.
+    * Test con numpy: 
+        * Precision: 296 / 296 = 1.0.
+        * Recall: 296 / 300 = 0.98.
+        * Falsos positivos: 0.
+        * Falsos negativos: 4.
+    * Training con skimage: 
+        * Precision: 3614 / 3617 = 0.999.
+        * Recall: 3614 / 3614 = 1.0.
+        * Falsos positivos: 3.
+        * Falsos negativos: 0.
+    * Test con skimage: 
+        * Precision: 299 / 299 = 1.0.
+        * Recall: 299 / 300 = 0.996.
+        * Falsos positivos: 0.
+        * Falsos negativos: 1.
+* Conclusión: **al parecer hay un cambio significante en los resultados de clasificación dependiendo de como quedan las imágenes en escala de grises, a favor del uso de Skimage para dicha conversión.**
