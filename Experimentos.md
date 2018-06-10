@@ -219,3 +219,23 @@
         * Falsos positivos: 0.
         * Falsos negativos: 1.
 * Conclusión: **al parecer hay un cambio significante en los resultados de clasificación dependiendo de como quedan las imágenes en escala de grises, a favor del uso de Skimage para dicha conversión.**
+### Experimento #5
+**Nota**: (el resto de los parametros son iguales al experimento #1)
+* Fecha:1/5/18, 13:30
+* Clasificador: LinearSVC(**C=250**, **class_weight={0: 2}**, dual=True, fit_intercept=True,
+     intercept_scaling=1, loss='squared_hinge', max_iter=1000,
+     multi_class='ovr', penalty='l2', random_state=None, tol=0.0001,
+     verbose=0)
+* Resultados de clasificación:
+    * Training: 
+        * Precision: 3614 / 3622 = 0.9977912755383765
+        * Recall: 3614 / 3614 = 1.0
+        * Falsos positivos: 8.
+        * Falsos negativos: 0.
+    * Test: 
+        * Precision: 294 / 294 = 1.0
+        * Recall: 294 / 300 = 0.98
+        * Falsos positivos: 0.
+        * Falsos negativos: 6.
+* Método de detección:
+* Resultados de detección:
