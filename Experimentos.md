@@ -263,3 +263,38 @@
         * Falsos negativos: 6.
 * Método de detección:
 * Resultados de detección:
+
+### Experimento #10
+* Fecha:18/6/18, 12:00
+* Autor: Genaro
+* Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/SVM/svmSample.py
+* Dataset(s):  Daimler e INRIA, 96x48,
+    * Daimler:
+        * Negativas: 6744.
+        * Positivas: 15660.
+    * INRIA:
+        * Negativas: 34879.
+        * Positivas: 614.
+    * Total: 
+        * Positivas 16274.
+        * Negativas: 41623.
+* Preprocesamiento: Resize de las imagenes del dataset de test a 46x98, **normalización max**.
+* Características: HOGs, {orientations=9,pixels_per_cell:(8,8),cells_per_block:(3,3),block_norm='L2-Hys',transform_sqrt=True}
+* Clasificador: LinearSVC(C=250, class_weight=None, dual=True, fit_intercept=True,
+     intercept_scaling=1, loss='squared_hinge', max_iter=1000,
+     multi_class='ovr', penalty='l2', random_state=None, tol=0.0001,
+     verbose=0)
+* Dataset(s) para detección: Daimler Pedestrian Segmentation Benchmark Dataset (solo peatones/ positivos)
+* Resultados de clasificación:
+    * Training: 
+        * Precision: 16079 / 17004 = 0.9456010350505764
+        * Recall: 16079 / 16274 = 0.9880176969399042
+        * Falsos positivos: 925.
+        * Falsos negativos: 195.
+    * Test: 
+        * Precision: 288 / 288 = 1.0
+        * Recall: 288 / 300 = 0.96
+        * Falsos positivos: 0.
+        * Falsos negativos: 12.
+* Método de detección:
+* Resultados de detección:
