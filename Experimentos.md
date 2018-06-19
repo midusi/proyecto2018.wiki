@@ -338,7 +338,7 @@
 * Fecha:18/6/18, 12:00
 * Autor: Genaro
 * Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/SVM/svmSample.py
-* Dataset(s):  Daimler e INRIA, **96x48 y 128x64**,
+* Dataset(s):  Daimler e INRIA, **96x48 y 128x64 HOGS concatenados**,
     * Daimler:
         * Negativas: 4500.
         * Positivas: 4500.
