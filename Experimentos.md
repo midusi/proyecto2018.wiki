@@ -368,3 +368,19 @@
         * Falsos negativos: 7.
 * Método de detección:
 * Resultados de detección:
+
+### Experimento #13
+* Fecha:20/6/18, 12:00
+* Autor: Genaro
+* Código: https://github.com/midusi/proyecto2018/blob/master/pedestrian/SVM/svmSample.py
+* Dataset(s):  Daimler e INRIA, **SOLO 128x64**,
+    * Daimler:
+        * Negativas: 3000.
+        * Positivas: 3000.
+    * INRIA:
+        * Negativas: 3000.
+        * Positivas: 614.
+    * Total: 
+        * Positivas **3614**.
+        * Negativas: **6000**.
+* **Resultados de clasificación por debajo de los obtenidos en el experimento #5 que tiene todos los mismos parámetros con excepción de la escala de 128*64**
